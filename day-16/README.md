@@ -8,6 +8,7 @@ AWS CloudWatch is a powerful monitoring and observability service provided by Am
 
 Advantages of AWS CloudWatch:
 
+
     Comprehensive Monitoring: CloudWatch allows you to monitor various AWS resources such as EC2 instances, RDS databases, Lambda functions, and more. You get a unified view of your entire AWS infrastructure.
 
     Real-Time Metrics: It provides real-time monitoring of metrics, allowing you to respond quickly to any issues or anomalies that might arise.
